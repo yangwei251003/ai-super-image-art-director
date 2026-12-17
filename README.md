@@ -76,3 +76,7 @@ third_party/               # 参考图库原许可
 自有代码、整理文字和本次示例按用户授权采用 [MIT](LICENSE)。图库机制摘记与五个改编保留 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) 来源及[原 MIT 声明](third_party/awesome-gpt-image-2.LICENSE)。品牌案例只保留短事实摘要、观察与推断，原图、Logo、模型、网站代码和私人素材不在本仓库。详见[来源与依赖边界](NOTICE.md)。
 
 后续可在有授权的真实案例中验证宿主生成、逐字审查和导出质量；知识卡更新需重新核对来源。现有来源日期保留原记录，本次没有声称逐页重审所有案例或验证营销效果。
+
+## 同一需求的方向评审
+
+按原离线流程生成示例，运行 examples/build_preview.py 后打开 _site/index.html#directions。评审区读取本次生成的三个风格和提示词，构图差异高亮。讲清结构与吸引注意分别采用人工编写的教学建议，不改检索分。改选后下载 JSON 可对比编辑建议、本人选择和三份提示词节选。固定评语仅适用于仓库中的合成 brief，输入或候选不匹配时构建会停止，以免套用无关建议。无需调用图像服务。
